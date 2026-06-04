@@ -39,12 +39,4 @@ using (auth.uid() = user_id);
 create index if not exists courses_user_id_created_at_idx
 on public.courses (user_id, created_at);
 
--- The assignment requires 3-4 mock course rows. This project creates those
--- rows from lib/course-seed.ts on first successful login:
--- - Advanced React Patterns
--- - Distributed Databases
--- - Type Theory and Compilers
--- - Machine Learning Systems
---
--- They are inserted per authenticated user so row-level security remains valid
--- instead of exposing one global set of course rows.
+
