@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  min-height: 100%;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 12%),
+    radial-gradient(circle at top, rgba(89, 216, 255, 0.1), transparent 22%),
+    radial-gradient(circle at 80% 0%, rgba(216, 255, 110, 0.08), transparent 20%),
+    #07090d;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 25%),
+    radial-gradient(circle at top left, rgba(89, 216, 255, 0.07), transparent 32%),
+    radial-gradient(circle at bottom right, rgba(138, 160, 255, 0.08), transparent 24%),
+    #07090d;
+  color: #c7d0e0;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(circle at center, black, transparent 80%);
+  opacity: 0.18;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(121, 131, 154, 0.5) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgba(121, 131, 154, 0.35);
+  border-radius: 9999px;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
